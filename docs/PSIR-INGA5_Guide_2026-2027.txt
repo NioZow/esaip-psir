@@ -1,0 +1,380 @@
+INGENIEUR Promo 2027 
+
+  Année : 5 
+  Semestre : 9 
+  FISA 
+
+PROJET SCIENTIFIQUE D’INITIATION A LA RECHERCHE 
+
+2026 - 2027 
+
+Enseignante référente : Mihaela BOUDEBS 
+
+Guide du projet 
+
+1. CADRE GENERAL du projet 
+
+1.1. Un nouveau projet – pourquoi ? 
+
+Le Projet Scientifique d’Initiation à la Recherche (PSIR) est une partie  intégrante du  cursus 
+pédagogique de la cinquième année à l’ESAIP.   
+
+C’est un projet semestriel réalisé par des groupes de quatre à cinq élèves ingénieurs autour 
+d’un  thème  de  recherche  et/ou  d’innovation.  Ainsi,  les  élèves  ingénieurs  en  formation  à 
+l’ESAIP  doivent  réaliser, sous  le tutorat d’un  enseignant-chercheur  de  l’ESAIP,  un  projet  de 
+dimension scientifique, afin de : 
+
+ 
+ 
+ 
+ 
+ 
+
+s’initier aux méthodes de recherches et de synthèse bibliographique, 
+consolider et acquérir des connaissances scientifiques,  
+se préparer à l’acquisition d’une vision professionnelle plus synthétique, 
+s’initier à la démarche scientifique, 
+se préparer à la rédaction du mémoire de stage ingénieur (Partie scientifique). 
+
+1.2. Objectifs spécifiques 
+
+l'élève 
+
+ingénieur.  Ce  travail  vise  tout  autant 
+
+Une école d’ingénieurs est aussi une formation par la Recherche. Ceci implique un important 
+travail  personnel  de 
+les  apports 
+méthodologiques  que  scientifiques.  L'objectif  de  ce  projet  scientifique  est  d'une  part  de 
+présenter les aspects théoriques de son domaine, d'autre part de développer une synergie 
+entre  les  différents  axes  de  recherche  s’appuyant  sur  les  enseignements  de  l’ESAIP,  d'en 
+faire  ressortir  les  concepts  communs et de  profiter  de  l'enrichissement mutuel  pour  initier 
+des  recherches  originales.  Cet  objectif  peut  être  repris  et  continué  au  travers  du  stage 
+d’ingénieur  qui  peut  se  dérouler  dans  un  laboratoire  de  recherche  ou  au  sein  d’un  service 
+R&D d’une entreprise. 
+
+MABC  
+
+2026-2027 
+
+1 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1.3. Partenariat de recherche 
+
+Le  groupe  d’élèves  constituant  le  PSIR  peut  être  accompagné  et  aidé  par  les  laboratoires 
+partenaires  du  CERADE,  le  Centre  de  Recherche  de  l’ESAIP.  Quelques  structures  ou 
+laboratoires  partenaires  sont  présentés  dans  la  liste  ci-dessous,  dont  les  enseignants 
+chercheurs de l’ESAIP assurent les contacts :  
+
+LPG – Université d’Angers (contact : Erica BICCHI), 
+LPHIA – Université d’Angers (contact : Mihaela BOUDEBS), 
+
+  CERADE – ESAIP (contact : Mihaela BOUDEBS), 
+ 
+ 
+  Groupe GAP – Université d’Angers (contact : Serge MBOKOU FOUKMENIOK), 
+ 
+LAREMA – Université d’Angers (contact : Da Cam PHAM), 
+ 
+LERIA – Université d’Angers (contact : Hiba AKLI), 
+  Autres laboratoires (contact : Mihaela BOUDEBS). 
+
+1.4. Domaines et orientations des sujets 
+
+Les thèmes abordés dans le cadre de ce projet consolident l’enseignement donné aux élèves 
+au cours de leur formation à l’ESAIP. Ces thèmes tournent autour de problèmes en relation 
+avec l’enseignement dispensé à l’école durant les Majeures, ainsi qu’une ouverture sur des 
+sujets adjacents à ces domaines : 
+
+ 
+
+Intelligence  Artificielle,  Cybersécurité,  Big  Data,  Objets  connectés,  Management 
+du numérique, 
+
+  Management QHSE, Gestion des risques, Maîtrise des énergies, Environnement et 
+
+économie circulaire, Sûreté globale et gestion de crises 
+
+L’entraînement  à  la  synthèse  est  l’un  des  objectifs  principaux  de  ce  projet.  Une  attention 
+particulière doit être donnée à : 
+
+  la réalisation de fiches descriptives des séances de travail de l’équipe, 
+ 
+
+la rédaction d’un article scientifique, validé par le tuteur du projet, mettant en 
+valeur le travail de recherche effectué,  
+
+Dans  l’espace  dédié  sur  Moodle  pour  ce  projet,  il  y  a  plusieurs  Fiches  d’Instructions  en 
+complément et en accompagnement à ce guide :  
+
+  PSIR - FI.001 - le calendrier des principales étapes de réalisation du PSIR, 
+  PSIR - FI.002 - liste de sujets, 
+  PSIR - FI.003 - liste des groupes, 
+  PSIR - FI.004 - liste des tuteurs, 
+  PSIR - FI.005 - fiche descriptive de l’orientation du sujet, 
+  PSIR - FI.006 - fiche de suivi du projet, 
+  PSIR - FI.007 - fiche d’évaluation du projet, 
+  PSIR_Template_2025 – modèle de rédaction d’un article scientifique 
+
+MABC  
+
+2026-2027 
+
+2 
+
+ 
+ 
+ 
+ 
+ 
+2. REALISATION du projet 
+
+2.1. Encadrement   
+
+Un référent du projet est désigné parmi les enseignants-chercheurs permanents de l’école 
+afin d’assurer une mission d’organisation, de coordination et de suivi de l’ensemble des PSIR 
+de l’école.  
+
+Le référent doit : 
+
+  Encourager  l’ensemble  des  enseignants-chercheurs  à  s’impliquer  par  la  proposition 
+de  thèmes  en  lien  avec  leur  activité  de  recherche  et/ou  d’encadrement  de  projets 
+applicatifs en entreprise - établir le document PSIR - FI.002 ; 
+
+  Solliciter les élèves pour élargir la diversité des sujets avec leurs centres d’intérêts ; 
+  Constituer des groupes en tenant compte des recommandations des responsables de 
+cycles afin d’intégrer des aménagements de composition des groupes si nécessaire - 
+établir le document PSIR - FI.003 ; 
+
+  Designer  les  tuteurs  en  faisant  appel  à  des  compétences  auprès  d’enseignants 
+
+spécialisés pour l’encadrement des projets - établir le document PSIR - FI.004 ;  
+
+  Assurer la validation des orientations des sujets proposés en tenant compte des avis 
+des  responsables  des  programmes  de  formation  par  rapport  aux  compétences 
+attendues, - valider le document PSIR - FI.005 ; 
+
+  Faciliter  la  mise  à  disposition  des  élèves  des  moyens  scientifiques  nécessaires  à 
+
+l’aboutissement de leurs projets ; 
+
+  Veiller au respect des objectifs recherchés par le PSIR ; 
+  Elaborer  et  veiller  au  respect  d’un  planning  du  déroulement  des  différentes  phases 
+de réalisation et de validation du PSIR - conformément au document PSIR - FI.001 ; 
+  Harmoniser les évaluations transmises par les tuteurs et transmettre aux assistantes 
+
+pédagogiques des filières les résultats de l’évaluation des projets réalisés. 
+
+Chaque  groupe  d’élèves  est  encadré,  dans  la  réalisation  de  son  projet  par  un  tuteur  du 
+projet.  La  mission  du  tuteur  du  projet  est  une  mission  d’orientation  et  de  suivi  pour  faire 
+aboutir un projet de groupe, dans le respect des objectifs fixés dans le paragraphe précédent 
+- établir le document PSIR - FI.005. 
+
+En particulier, le tuteur de projet doit : 
+
+  Valider un planning prévisionnel de réalisation du projet développé par les élèves, 
+  Valider la problématique du projet, 
+  Veiller au respect des orientations définies au paragraphe précédent, 
+  Evaluer et encourager l’implication de chaque élève du groupe dans le projet, 
+  Veiller à la qualité des livrables réalisés par les élèves 
+
+Ses missions seront enregistrées dans les fiches PSIR - FI.005, PSIR - FI.006 et PSIR - FI.007. 
+
+2.2. Budget 
+
+Pour  tout  projet  qui  nécessite  un  investissement  (matériels,  documents,  droit  ou  licence, 
+etc.),  un  budget  prévisionnel  doit  être  présenté  au  référent  PSIR,  avant  tout  engagement 
+financier.  Aucun  achat  ne  pourra  se  faire,  dans  ce  cadre,  sans  passer  par  les  services  de 
+l’école. 
+
+MABC  
+
+2026-2027 
+
+3 
+
+ 
+ 
+ 
+ 
+ 
+2.3. Etapes de réalisation 
+
+La durée de réalisation du PSIR est de 10 semaine environs (mi-septembre à mi-janvier) en 
+formation 
+initiale  statut  apprenti.  Les  différentes  phases  de  réalisation  du  PSIR 
+sont détaillées ci-dessous. 
+
+Phase préparative  
+Dès le mois de septembre en formation par apprentissage, une communication est faite aux 
+élèves  par  le  référent  sur  les  modalités  de  réalisation  du  PSIR.  Ensuite,  cette  phase  est 
+complétée  par  la  constitution  des  groupes  et  la  découverte  des  sujets  proposés.  La 
+constitution des groupes est réalisée par le référent du PSIR. 
+
+Phase 1 
+Les élèves devront décider de l’orientation et de la problématique de leur sujet avec l’aide 
+de  leur tuteur pédagogique désigné. Cette phase  doit être achevée avant la fin octobre de 
+l’année  pédagogique  en  cours  par  une  validation  de  la  fiche  descriptive  du  projet PSIR  - 
+FI.005. Le groupe du projet est tenu de contacter le tuteur et d’échanger lors des réunions. 
+Le groupe projet déposera ensuite cette fiche dans l’espace Moodle associé au PSIR. 
+
+Par  la  suite,  une  communication  régulière  sur  le  déroulement  des  projets  PSIR  pour  la 
+période en cours doit être poursuivie entre chaque tuteur et son groupe, à la demande des 
+membres du groupe de projet. Les échanges seront consignés dans la fiche de suivi PSIR - 
+FI.006 en partenariat entre tuteur et membres du groupe. Si nécessaire et seulement pour 
+des situations exceptionnelles de difficultés d’avancement, le référent du PSIR sera informé 
+rapidement. 
+
+Phase 2 
+Travail de recherche à effectuer par les élèves : 
+
+  Exploration  du  sujet :  définition  du  (ou  des)  mot(s)  clés,  pour  extraire  le  (ou  les) 
+
+thème(s) à couvrir et définir les objectifs de recherche du PSIR. 
+
+  Recherche de l'existant : recherche d’articles ou de publications scientifiques. Cette 
+recherche  documentaire  sera  la  plus  exhaustive  possible  et  aboutira  à  la  rédaction 
+d’une synthèse bibliographique bien référencée. 
+
+  Analyse de l'existant : au vu de leurs connaissances et des éléments trouvés dans la 
+recherche bibliographique, les élèves donneront leur avis, leur analyse critique de la 
+problématique  étudiée 
+freins  technologiques, 
+scientifiques, humains, financiers, … au développement de ces axes de recherche) ... 
+  Proposition/ouverture :  éventuellement  proposer  une  nouvelle  méthode  ou 
+
+(en  citant  par  exemple, 
+
+les 
+
+l’amélioration d’une méthode existante et argumenter la proposition. 
+
+  Rédaction :  rédiger  l’article  scientifique  en  vue  de  la  validation  du  PSIR  (phases  3). 
+Dans le cas d’un défi inter-écoles une présentation éventuelle sera demandée pour le 
+groupe désigné à représenter l’ESAIP. 
+
+Phase 3  
+Une  synthèse,  sous forme  d’un  article  scientifique,  sur  le  travail  accompli  est  élaborée  par 
+chaque groupe de projet. 
+Après  validation par le tuteur  pour  évaluation,  les  élèves déposeront  sur  Moodle dans la 
+section dédiée au projet : 
+
+  L’article  scientifique  dans  un  fichier  numérique  pdf,  en  respectant  les  noms  des 
+
+fichiers comme ci-dessous 
+
+MABC  
+
+2026-2027 
+
+4 
+
+ 
+PSIR_IRA2026_NOMa_NOMb_NOMc_NOMd_NOMe.pdf 
+PSIR_GREA2026_NOMa_NOMb_NOMc_NOMd_NOMe.pdf 
+
+  La fiche PSIR - FI.006 qui consigne la gestion du projet lors du semestre. 
+
+L’article, de 8 à 10 pages maximum, doit comporter en particulier les éléments suivants : 
+
+  un résumé en anglais du projet, 
+  une introduction sur le thème étudié, 
+  une synthèse bibliographique exhaustive et une analyse scientifique  
+  une liste bibliographique exhaustive utilisée dans le développement du projet. 
+
+L’article devra respecter le modèle de rédaction du fichier annexe « PSIR_Template_2024 » 
+que  les  élèves  trouveront  en  ligne  sur  Moodle.  La  validation  du  travail  ne  pourra  se  faire 
+qu’en cas de respect du format et de la trame de rédaction. Tout autre format est donc à 
+proscrire. 
+
+Rappel :  Tout  document  utilisé  pour  la  rédaction  du  rapport  doit  être  référencé  dans  la 
+bibliographie. Il ne sera admis aucun plagiat. 
+
+3.  SUPPORTS BIBLIOGRAPHIQUES 
+
+La  bibliographie  ne  devra  comporter  que  des  articles  scientifiques  pertinents,  c’est  à  dire 
+reconnus par l’ensemble de la communauté scientifique nationale ou internationale (thèses, 
+publications, livres et ouvrages scientifiques). 
+
+A  titre  d’information,  les  élèves  pourront  trouver  ces  différents  ouvrages  de  la  façon 
+suivante : 
+
+  à  partir  du  site  http://www.sciencedirect.com  ou  autre  lien  fourni  sur  l’espace 
+
+Moodle ; 
+
+  à  partir  des  bases  de  données  des  bibliothèques  universitaires,  sections  revues 
+
+spécialisées ; 
+
+  en  téléchargeant  des  ressources  pertinentes  et  fiables  disponibles  gratuitement  sur 
+
+Internet ; 
+
+  éventuellement,  en  demandant  la  (ou  les)  publication(s)  pertinente(s)  auprès  des 
+
+auteurs concernés ; 
+
+  en s’adressant au tuteur du projet qui guidera les élèves dans leur recherche. 
+
+L’évaluation  de  l’article  scientifique  portera  en  grande  partie  sur  la  qualité des  références 
+utilisées. 
+
+4.  EVALUATION et VALIDATION 
+
+L’évaluation porte sur : 
+
+  Le livrable écrit (sous la forme d’un article scientifique), coefficient 2/10 ; 
+  La  conduite  de  projet  (organisation,  assiduité  dans  les  réunions  avec  le  tuteur  et 
+
+implication de chaque étudiant dans le projet), coefficient 3,5/10.  
+
+  La qualité des lectures pour les sources, la compréhension, la maitrise et les débats 
+
+avec le tuteur sur le sujet, coefficient 4,5/10. 
+
+MABC  
+
+2026-2027 
+
+5 
+
+ 
+ 
+ 
+ 
+ 
+Après  réception  des  livrables,  le  tuteur  du  projet  consigne  ses  appréciations  dans  la  fiche 
+d’évaluation du projet PSIR_1 - FI.007.  
+
+A partir de cette fiche d’évaluation et de celle du suivi PSIR - FI.006, déposée sur Moodle, le 
+référent  du  projet  synthétise  et  uniformise  les  appréciations  par  rapport  aux  exigences  de 
+cette activité pédagogique. Le référent transmet les résultats des évaluations à la gestion de 
+la scolarité. 
+
+Les meilleurs projets PSIR peuvent être présentés lors d’une communication type défi école 
+d’ingénieur et seront diffusés sur le site internet de l’Esaip. 
+
+(https://recherche.esaip.org/ ). 
+
+MABC  
+
+2026-2027 
+
+6 
+
+ 
+
