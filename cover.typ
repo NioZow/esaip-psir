@@ -31,8 +31,6 @@
   #text(size: 10pt, weight: "bold", fill: Accent2, tracking: 1pt)[
     PROJET SCIENTIFIQUE D'INITIATION À LA RECHERCHE (PSIR)
   ]
-  #v(1.2em)
-  #text(size: 8.5pt, fill: Muted)[Scientific initiation article]
 
   #v(1.4em)
 
@@ -59,7 +57,7 @@
     gutter: 1.2cm,
     align: (left + top, left + top),
     [
-      #text(size: 9pt, weight: "bold", fill: Accent)[Authors (group members)]
+      #text(size: 9pt, weight: "bold", fill: Accent)[Authors]
       #v(0.4em)
       #text(size: 9.5pt)[
         Mathis Boistault \

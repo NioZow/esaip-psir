@@ -9,8 +9,9 @@ permission:
   list: allow
   todowrite: allow
   webfetch: allow
+  shell: allow
   bash:
-    "*": ask
+    "*": allow
     "typst *": allow
 ---
 

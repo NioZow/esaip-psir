@@ -1,5 +1,5 @@
 % PSIR 2026-2027: Bibliography for "Too Big to Handshake"
-% 20 entries, all freely accessible with a direct full-text link.
+% Entries are limited to sources cited in article.typ.
 % Cite inline with the Typst citation syntax; verify all keys resolve before submission.
 
 % ---------------------------------------------------------------------------
@@ -36,23 +36,43 @@
   url          = {https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.205.pdf}
 }
 
-@misc{fips206,
-  title        = {FIPS 206 (FN-DSA): FFT over NTRU-Lattice-Based Digital Signature Algorithm},
+@misc{fndsa,
+  title        = {{FN-DSA}: Glossary},
   author       = {{National Institute of Standards and Technology}},
-  year         = {2024},
-  number       = {FIPS 206},
-  howpublished = {Federal Information Processing Standards Publication, in development},
-  note         = {Draft not yet published; status per NIST PQC project page https://csrc.nist.gov/projects/post-quantum-cryptography}
+  year         = {2026},
+  howpublished = {NIST Computer Security Resource Center},
+  note         = {Expands FN-DSA as FFT-Over-NTRU-Lattice-Based Digital Signature Algorithm; source NIST IR 8528; accessed 22 December 2026},
+  url          = {https://csrc.nist.gov/glossary/term/fn_dsa}
 }
 
-@misc{rfc8446,
+@misc{fips206,
+  title        = {Post-Quantum Cryptography},
+  author       = {{National Institute of Standards and Technology}},
+  year         = {2026},
+  howpublished = {NIST Computer Security Resource Center},
+  note         = {Falcon selected for ongoing standardization as FN-DSA; no final FIPS 206 parameter table; accessed 22 December 2026},
+  url          = {https://csrc.nist.gov/projects/post-quantum-cryptography}
+}
+
+@misc{rfc9846,
   title        = {The Transport Layer Security ({TLS}) Protocol Version 1.3},
   author       = {Rescorla, Eric},
-  year         = {2018},
-  number       = {RFC 8446},
+  year         = {2026},
+  month        = {July},
+  number       = {RFC 9846},
   howpublished = {IETF},
-  doi          = {10.17487/RFC8446},
-  url          = {https://www.rfc-editor.org/rfc/rfc8446.html}
+  doi          = {10.17487/RFC9846},
+  url          = {https://www.rfc-editor.org/rfc/rfc9846.html}
+}
+
+@misc{rfc9881,
+  title        = {Internet {X.509} Public Key Infrastructure -- Algorithm Identifiers for the Module-Lattice-Based Digital Signature Algorithm ({ML-DSA})},
+  author       = {Massimo, Jake and Kampanakis, Panos and Turner, Sean and Westerbaan, Bas E.},
+  year         = {2025},
+  number       = {RFC 9881},
+  howpublished = {IETF},
+  doi          = {10.17487/RFC9881},
+  url          = {https://www.rfc-editor.org/rfc/rfc9881.html}
 }
 
 @misc{rfc9000,
@@ -63,6 +83,16 @@
   howpublished = {IETF},
   doi          = {10.17487/RFC9000},
   url          = {https://www.rfc-editor.org/rfc/rfc9000.html}
+}
+
+@misc{rfc7748,
+  title        = {Elliptic Curves for Security},
+  author       = {Langley, Adam and Hamburg, Mike and Turner, Sean},
+  year         = {2016},
+  number       = {RFC 7748},
+  howpublished = {IRTF},
+  doi          = {10.17487/RFC7748},
+  url          = {https://www.rfc-editor.org/rfc/rfc7748.html}
 }
 
 @misc{rfc8032,
@@ -93,50 +123,70 @@
   title        = {Merkle Tree Certificates},
   author       = {Benjamin, David and O'Brien, Devon and Westerbaan, Bas E. and Valenta, Luke and Valsorda, Filippo},
   year         = {2026},
-  number       = {draft-ietf-plants-merkle-tree-certs-08},
+  number       = {draft-ietf-plants-merkle-tree-certs-09},
   howpublished = {IETF PLANTS Working Group},
-  note         = {Work in progress},
+  note         = {2 December 2026; Working Group Last Call since 11 December 2026},
   url          = {https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/}
 }
 
 @misc{composite,
-  title        = {Hybrid Key Exchange in {TLS} 1.3},
-  author       = {Stebila, Douglas and Fluhrer, Scott and Gueron, Shay},
+  title        = {Composite Module-Lattice-Based Digital Signature Algorithm ({ML-DSA}) for Use in {X.509} Public Key Infrastructure},
+  author       = {Ounsworth, Mike and Gray, John and Pala, Massimiliano and Klaußner, Jan and Fluhrer, Scott},
   year         = {2026},
-  number       = {draft-ietf-tls-hybrid-design-16},
-  howpublished = {IETF TLS Working Group},
-  note         = {Work in progress},
-  url          = {https://datatracker.ietf.org/doc/draft-ietf-tls-hybrid-design/}
+  number       = {RFC 10073},
+  howpublished = {IETF},
+  doi          = {10.17487/RFC10073},
+  url          = {https://www.rfc-editor.org/rfc/rfc10073.html}
 }
 
 @misc{tlsmldsa,
   title        = {Use of {ML-DSA} in {TLS} 1.3},
-  author       = {{IETF TLS Working Group}},
+  author       = {Hollebeek, Tim and Schmieg, Sophie and Westerbaan, Bas E.},
   year         = {2026},
   number       = {draft-ietf-tls-mldsa-06},
   howpublished = {IETF TLS Working Group},
-  note         = {Work in progress},
+  note         = {11 September 2026; active Internet-Draft in the RFC Editor queue},
   url          = {https://datatracker.ietf.org/doc/draft-ietf-tls-mldsa/}
 }
 
 @misc{tlsmlkem,
-  title        = {Post-Quantum Hybrid {ECDHE-MLKEM} Key Agreement for {TLSv1.3}},
-  author       = {{IETF TLS Working Group}},
+  title        = {Post-Quantum Traditional ({PQ/T}) Hybrid Key Agreement Mechanisms for {TLS} 1.3},
+  author       = {Kwiatkowski, Krzysztof and Kampanakis, Panos and Westerbaan, Bas E. and Stebila, Douglas},
   year         = {2026},
-  number       = {draft-ietf-tls-ecdhe-mlkem-05},
-  howpublished = {IETF TLS Working Group},
-  note         = {Work in progress},
-  url          = {https://datatracker.ietf.org/doc/draft-ietf-tls-ecdhe-mlkem/}
+  number       = {RFC 10024},
+  howpublished = {IETF},
+  doi          = {10.17487/RFC10024},
+  url          = {https://www.rfc-editor.org/rfc/rfc10024.html}
 }
 
 @misc{trustanchor,
   title        = {{TLS} Trust Anchor Identifiers},
-  author       = {{IETF TLS Working Group}},
+  author       = {Beck, B. and Benjamin, D. and O'Brien, D. and Nekritz, K.},
   year         = {2026},
-  number       = {draft-ietf-tls-trust-anchor-ids-07},
+  number       = {draft-ietf-tls-trust-anchor-ids-08},
   howpublished = {IETF TLS Working Group},
-  note         = {Work in progress},
+  note         = {2 December 2026; work in progress},
   url          = {https://datatracker.ietf.org/doc/draft-ietf-tls-trust-anchor-ids/}
+}
+
+@misc{pqhybridx509,
+  title        = {Multiple Public-Key Algorithm {X.509} Certificates},
+  author       = {Truskovsky, Alexander and Van Geest, Daniel and Fluhrer, Scott and Kampanakis, Panos and Ounsworth, Mike and Mister, Seth},
+  year         = {2023},
+  number       = {draft-truskovsky-lamps-pq-hybrid-x509-02},
+  howpublished = {IETF LAMPS Working Group},
+  note         = {Expired; tombstone notice states that the draft is no longer pursued at the IETF},
+  url          = {https://datatracker.ietf.org/doc/draft-truskovsky-lamps-pq-hybrid-x509/}
+}
+
+@misc{cabbr,
+  title        = {Baseline Requirements for the Issuance and Management of Publicly-Trusted {TLS} Server Certificates},
+  author       = {{CA/Browser Forum}},
+  year         = {2026},
+  number       = {Version 2.3.2},
+  howpublished = {CA/Browser Forum},
+  note         = {Dated 3 December 2026; sections 6.1.7 and 6.3.2},
+  url          = {https://cabforum.org/working-groups/server/baseline-requirements/requirements/}
 }
 
 % ---------------------------------------------------------------------------
@@ -144,10 +194,11 @@
 % ---------------------------------------------------------------------------
 
 @misc{sigzoo,
-  title        = {Post-Quantum Signatures Zoo (sizes and CPU benchmarks)},
+  title        = {Post-Quantum Schemes Compared Across Standards Programmes},
   author       = {{PQShield}},
-  year         = {2024},
-  howpublished = {PQShield},
+  year         = {2026},
+  howpublished = {PQShield NIST Signatures Zoo},
+  note         = {Continuously updated sizes and benchmarks; last data change 15 December 2026; accessed 22 December 2026},
   url          = {https://pqshield.github.io/nist-sigs-zoo/}
 }
 
@@ -156,7 +207,36 @@
   author       = {Westerbaan, Bas},
   year         = {2026},
   howpublished = {Cloudflare Blog},
+  note         = {7 April 2026},
   url          = {https://blog.cloudflare.com/post-quantum-roadmap}
+}
+
+@misc{cf-mtc-2026,
+  title        = {Building a Post-Quantum Certificate Authority with Merkle Tree Certificates},
+  author       = {Galicer, Mari},
+  year         = {2026},
+  howpublished = {Cloudflare Blog},
+  note         = {29 September 2026},
+  url          = {https://blog.cloudflare.com/pq-ca-with-mtcs/}
+}
+
+@misc{le-pq-2026,
+  title        = {A Post-Quantum Future for {Let's Encrypt}},
+  author       = {Gabbitas, Andrew},
+  year         = {2026},
+  howpublished = {Let's Encrypt},
+  note         = {3 June 2026, updated 2 December 2026},
+  url          = {https://letsencrypt.org/2026/06/03/pq-certs/}
+}
+
+@misc{rfc8879,
+  title        = {{TLS} Certificate Compression},
+  author       = {Ghedini, Alessandro and Vasiliev, Victor},
+  year         = {2020},
+  number       = {RFC 8879},
+  howpublished = {IETF},
+  doi          = {10.17487/RFC8879},
+  url          = {https://www.rfc-editor.org/rfc/rfc8879.html}
 }
 
 % ---------------------------------------------------------------------------
@@ -188,15 +268,6 @@
   booktitle    = {2022 7th International Conference on Computer Science and Engineering (UBMK)},
   doi          = {10.1109/ubmk55850.2022.9919545},
   url          = {https://acikerisim.gumushane.edu.tr/xmlui/handle/20.500.12440/5749?locale-attribute=en}
-}
-
-@article{montenegro2026,
-  title        = {Comparative Analysis of Post-Quantum Handshake Performance in {QUIC} and {TLS} Protocols},
-  author       = {Montenegro, Jos{\'e} A. and Rios, Ruben and Bonilla, Javier},
-  year         = {2026},
-  journal      = {Computer Networks},
-  doi          = {10.1016/j.comnet.2025.111957},
-  url          = {https://doi.org/10.1016/j.comnet.2025.111957}
 }
 
 @article{gidney2021,

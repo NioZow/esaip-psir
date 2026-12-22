@@ -10,11 +10,7 @@ permission:
   todowrite: allow
   webfetch: allow
   bash:
-    "*": deny
-    "typst compile *": allow
-    "typst query *": allow
-    "rg *": allow
-    "curl https://api.crossref.org/*": allow
+    "*": allow
 ---
 
 You are the **PSIR verifier**. You do **not** edit the article. You audit it and
