@@ -24,7 +24,7 @@
           ];
           shellHook = ''
             export name="psir"
-            export TYPST_FONT_PATHS="${pkgs.dejavu_fonts}/share/fonts/truetype"
+            export TYPST_FONT_PATHS="$PWD/assets:${pkgs.dejavu_fonts}/share/fonts/truetype"
           '';
         };
       }
