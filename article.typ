@@ -73,8 +73,7 @@ quantum computer affects authentication as well as key exchange @astrizi2024. Th
 post-quantum authentication also requires coordinated changes in certification
 authorities (CAs), Online Certificate Status Protocol (OCSP) responders and
 Certificate Revocation List (CRLs) @astrizi2024. During key establishment, an
-ephemeral public key is sent as part of the handshake @fips203;
-@rfc9846, but certificate authentication repeats public keys and signatures
+ephemeral public key is sent as part of the handshake @rfc9846, but certificate authentication repeats public keys and signatures
 across several certificates and their signed evidence @rfc9846; @mtc.
 
 Certificate Transparency (CT) logs sign a timestamp that promises to include a
@@ -84,7 +83,6 @@ the links between certificates in a chain @rfc9846. Because the handshake
 repeats these public keys and signatures across the chain and the other
 authentication messages, the size of each signature affects the total bytes
 that a server sends before the handshake is complete @fips204; @fips205.
-This also increases the size of certificates globally and therefore their cost of storage for actors of the WebPKI.
 
 #block(
   inset: (x: 12pt, y: 8pt),
@@ -130,8 +128,8 @@ handshake compared with TLS 1.2 @sikeridis2020. A trust-anchor certificate may b
 omitted when the peer already holds it @rfc9846, so the analytical model
 transmits a leaf and an intermediate certificate but not the root @rfc9846. This
 serves as the model's scenario for one chain; it is not a description of every
-deployed chain. Certificate validation also depends on CAs, revocation
-responders and trust stores, which any authentication change has to update
+deployed chain. Certificate validation also depends on revocation and
+trust infrastructure, which any authentication change has to update
 @astrizi2024. X.509 certificates in current WebPKI deployments usually range
 from 0.5 kB to 1.5 kB, chains usually contain two to four certificates, and 77%
 of the chains in one measurement used one or two intermediate CAs
@@ -179,11 +177,8 @@ high, from 2,953 to 6,681 logical qubits and from about
 $9 times 10^{25}$ to $4 times 10^{45}$ T gates, and the authors state that
 running the circuit on an actual device seems challenging even without error
 correction @grassl2016.
-.hese estimates use the same basis: logical qubit counts for the circuits, before error correction @gidney2021; @grassl2016.
-Factoring RSA-2048 needs about 6,200 logical qubits before error-correction overhead @gidney2021, while AES key search needs 2,953 to 6,681 logical qubits without error correction and
-very large gate counts at current key sizes @grassl2016. The quantum threat therefore affects public-key authentication and symmetric encryption differently, as asymmetric encryption is essentially broken
-while asymmetric encryption is only weakened @gidney2021; @grassl2016. Changing authentication is also an organisational problem, because trust stores, certificate authorities, online certificate status
-checking services and certificate revocation lists must change together @astrizi2024. The next section, Overview of the Primitives, starts with tables
+These estimates use the same basis: logical qubit counts for the circuits, before error correction @gidney2021; @grassl2016.
+The quantum threat therefore affects public-key authentication and symmetric encryption differently: public-key cryptography is essentially broken, while symmetric encryption is only weakened @gidney2021; @grassl2016. Changing authentication is also an organisational problem that touches the actors listed in Section 1 @astrizi2024. The next section, Overview of the Primitives, starts with tables
 comparing key and signature sizes.
 
 == Overview of the Primitives
@@ -255,7 +250,7 @@ depend on implementation and hardware @sikeridis2020; @tasopoulos2022;
     Standardized signature sizes and FN-DSA status. FIPS 205 gives the same
     sizes for SHA2 and SHAKE variants; in the SLH-DSA parameter-set names, the
     suffix `s` denotes relatively small signatures and the suffix `f` denotes
-    relatively fast signature generation @fips204; @fips205; @fndsa; @fips206.
+    relatively fast signature generation @fips205; @fndsa; @fips206.
   ],
 )<tab-dsa>
 
@@ -449,8 +444,10 @@ returns a Signed Certificate Timestamp (SCT), a signed promise to include the
 certificate @scheitle2018, and SCT and OCSP signatures add significant data to
 the handshake; the chains measured by Sikeridis et al. excluded them
 @sikeridis2020. In the MTC example two SCTs account for two of the three
-signatures in the 9,927-byte figure @mtc; @fips204. Log entries contain a public
-key and a CA signature, so larger values increase log storage @mtc. The
+signatures in the 9,927-byte figure @mtc; @fips204. In the MTC design a log entry
+stores a hash of the public key and no signature, so larger keys and signatures
+do not grow the entry, while the total storage of a log scales with the number
+of entries added @mtc. The
 CA/Browser Forum schedule lowers maximum subscriber-certificate validity from
 200 days on 15 March 2026 to 100 days in 2027 and 47 days in 2029, so a
 certificate can be renewed about 4.3 times as often (200/47) @cabbr, and
@@ -524,7 +521,7 @@ trust policy; these signatures cover many entries but still travel with each
 certificate @mtc. A *landmark-relative* certificate omits them, because the
 client already holds and trusts the subtree root as a landmark @mtc. This needs
 processing delay and up-to-date client state, so the draft recommends deploying
-a standalone certificate alongside and does not define landmark distribution as
+a standalone certificate alongside it and does not define landmark distribution as
 one universal protocol @mtc.
 
 #figure(
@@ -614,7 +611,7 @@ architectural calculation rather than a measured handshake saving @fips204;
 Direct root-to-subscriber issuance would remove the intermediate from the
 certification path @rfc9846, but CA/Browser Forum Baseline Requirements section
 6.1.7 limits root-key signing to named cases, including subordinate CA
-certificates, and do not include subscriber certificates, so that option is
+certificates, and does not include subscriber certificates, so that option is
 outside current public-WebPKI rules @cabbr. Sikeridis et al. describe root CA
 certificates as normally kept offline for security purposes @sikeridis2020, so
 direct issuance would also change how often the root key is used. Sikeridis et
@@ -684,7 +681,7 @@ across those levels.
 
 The criteria do not vary in the same direction. Bytes and packet count control whether a
 server flight crosses the TCP congestion window and adds a round trip, while
-signing and verification costs affect server CPU time and client wait time.
+signing and verification costs affect server CPU time and client wait time @sikeridis2020; @rfc9846.
 Sikeridis et al. measured smaller chain and signature sizes for Falcon 512 than
 for Dilithium II but a longer signing time, 6.50 ms against 0.41 ms on a cloud
 instance, and their handshake times depend on both @sikeridis2020. Zheng et al.
@@ -695,8 +692,8 @@ evidence unresolved @sikeridis2020; @zheng2024.
 
 == Architecture and Evidence Matrix
 
-@tab-matrix places architectural properties next to maturity evidence and leaves
-deployment unrated where the checked sources provide no score.
+@tab-matrix places architectural properties next to maturity evidence and rates
+deployability qualitatively from the cited sources.
 
 #figure(
   scope: "parent",
@@ -752,8 +749,9 @@ MTC, the added cost is split between the proof, whose size grows with the
 logarithm of subtree size, and the required cosignatures or landmark state
 @mtc. Composite X.509 keeps the existing chain and revocation model but adds a
 second key and signature to each certificate and limits strong unforgeability
-@composite. Chain reduction saves one key and signature per removed intermediate
-but is blocked by issuance rules @cabbr; mixed-signature chains save time in one
+@composite. Chain reduction would save one key and signature per removed intermediate
+@fips204; @fips205, but direct root-to-subscriber issuance, the route that would
+remove the intermediate, is excluded by current CA/Browser Forum rules @cabbr; mixed-signature chains save time in one
 measurement but require verifier support for both algorithms @sikeridis2020.
 KEMTLS replaces signatures with KEM operations and can remove signature code from
 the server trusted code base, at the cost of a changed handshake and, in one
@@ -838,10 +836,8 @@ open questions stated in Section 6.
 
 = Toward a Scalable Post-Quantum WebPKI
 
-The figures in Section 3 imply several consequences. Only ML-DSA-44 would fit
-inside the stated 14,600-byte allowance with a clear margin (9,884 bytes,
-67.7%), and ML-DSA-65 would leave 769 bytes before certificate metadata, SCTs and
-revocation responses @fips204; @rfc9846. A deployment study should therefore
+The figures in Section 3 imply several consequences. ML-DSA-44 would fit
+inside the stated 14,600-byte allowance with a clear margin (9,884 bytes, 67.7%), while ML-DSA-65 would fit with only 769 bytes left for the excluded material @fips204; @rfc9846. A deployment study should therefore
 report full handshake bytes, packet counts, connection latency percentiles and
 failure rates, and it should separate certificate metadata, SCT and revocation
 delivery and chain selection, since the lower-bound model excludes them
